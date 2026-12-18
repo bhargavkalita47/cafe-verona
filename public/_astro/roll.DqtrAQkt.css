@@ -54,3 +54,20 @@
 .l-footer__symbol{width:180rem}
 .verona-instagram{display:inline-flex;margin-left:16rem;padding:14rem 18rem;font-size:14rem;border-bottom:1px solid var(--verona-gold)}
 @media(width<=767px){.l-header__logo{width:34rem}.p-home-mv__symbol{width:180rem}.l-footer__symbol{width:145rem}.verona-instagram{margin-left:8rem}}
+
+/* Official high-resolution botanical identity. Preserve the original alpha and crop only transparent padding. */
+.l-header__logo{width:52rem}
+.verona-header-emblem{
+  display:block;
+  width:100%;
+  aspect-ratio:650/542;
+  background-color:currentColor;
+  -webkit-mask:url("/media/verona-botanical-original.webp") no-repeat 48.9324% 6.6667% / 272.9231% 163.6531%;
+  mask:url("/media/verona-botanical-original.webp") no-repeat 48.9324% 6.6667% / 272.9231% 163.6531%;
+}
+.verona-logo-frame{display:block;position:relative;width:100%;aspect-ratio:1234/850;overflow:hidden}
+.p-home-mv__symbol .verona-logo-frame img,.l-footer__symbol .verona-logo-frame img{
+  display:block;position:absolute;width:143.7601%;height:auto;max-width:none;left:-21.8801%;top:-2.3529%;
+}
+.p-home-mv__symbol .verona-logo-frame img{filter:brightness(0) invert(1);opacity:.96}
+@media(width<=767px){.l-header__logo{width:42rem}}
